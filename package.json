@@ -1,0 +1,12 @@
+{
+  "name": "location-share",
+  "version": "1.0.0",
+  "description": "Deljenje lokacije uz dozvolu korisnika",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
